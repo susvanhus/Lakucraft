@@ -40,6 +40,24 @@ async function loadServerStatus() {
 
 loadServerStatus();
 
+const voteLinksElement = document.getElementById("vote-links");
+if (voteLinksElement && Array.isArray(config.voteLinks)) {
+  config.voteLinks.forEach(({ label, url }) => {
+    if (!label || !url || !url.startsWith("https://")) return;
+    const link = document.createElement("a");
+    link.className = "vote-card";
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    const name = document.createElement("strong");
+    name.textContent = label;
+    const action = document.createElement("span");
+    action.textContent = "Äänestä ↗";
+    link.append(name, action);
+    voteLinksElement.append(link);
+  });
+}
+
 if (address && addressElement && copyButton && note) {
   addressElement.textContent = address;
   copyButton.disabled = false;
@@ -50,7 +68,7 @@ copyButton?.addEventListener("click", async () => {
   if (!address) return;
   try {
     await navigator.clipboard.writeText(address);
-    toast.textContent = "Palvelimen osoite kopioitu.";
+    toast.textContent = "Kopioitu! Palvelimen osoite on leikepöydällä.";
   } catch {
     toast.textContent = `Palvelimen osoite: ${address}`;
   }
