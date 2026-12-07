@@ -31,5 +31,9 @@
 .voicechat-card h2{font:800 clamp(28px,4vw,40px) Manrope,sans-serif;margin:14px 0}
 .voicechat-card>p:not(.eyebrow){color:#66685f;font-size:13px;line-height:1.75}
 .voicechat-card .button{margin-top:10px}.voicechat-card .voicechat-note{margin-top:20px;font-size:11px!important}
-@media(max-width:760px){.community-section{padding:68px 23px}.community-grid{grid-template-columns:1fr}.votes-section{padding:66px 23px}.vote-grid{grid-template-columns:1fr}.voicechat-section{padding:48px 23px}.topbar nav>a[href="#aanesta"]{display:inline-flex}}
+.gallery-section{background:#11130f;color:#f7f4ec;padding:82px 24px}
+.gallery-item{max-width:1050px;margin:0 auto}
+.gallery-item img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;border:1px solid #343a30;border-radius:10px;box-shadow:0 18px 48px #0005}
+.gallery-item figcaption{margin-top:12px;color:#b8b9b1;text-align:center;font-size:12px}
+@media(max-width:760px){.community-section{padding:68px 23px}.community-grid{grid-template-columns:1fr}.votes-section{padding:66px 23px}.vote-grid{grid-template-columns:1fr}.voicechat-section{padding:48px 23px}.topbar nav>a[href="#aanesta"],.topbar nav>a[href="#galleria"]{display:inline-flex}}
 @media(max-width:520px){.topbar nav>a[href="#yhteispalvelin"],.topbar nav>a[href="index.html#yhteispalvelin"]{display:none}}
