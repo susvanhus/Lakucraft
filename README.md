@@ -21,4 +21,4 @@ Valmis staattinen sivusto GitHub Pagesiin. Sivusto toimii ilman build-työkaluja
 
 Sivun voi esikatsella avaamalla `index.html` selaimessa.
 
-Etusivun äänestysnapit luetaan `config.js`-tiedostosta. Ylläpito-/uutislinkki avaa Discordin, ja liittymissivulla on ohje Simple Voice Chat -asiakasmodin lataamiseen. Osoitteen kopiointi näyttää onnistumisviestin; etusivun ja liittymissivun osoite tulee `serverAddress`-asetuksesta.
+Etusivun äänestysnapit luetaan `config.js`-tiedostosta. Ylläpito esitellään etusivulla, ja liittymissivulla on ohje Simple Voice Chat -asiakasmodin lataamiseen. Osoitteen kopiointi näyttää onnistumisviestin; etusivun ja liittymissivun osoite tulee `serverAddress`-asetuksesta.
